@@ -1,47 +1,43 @@
 # 🍽️ DineRoot - Premium Responsive Restaurant Landing Page
 
-**DineRoot** is a modern, high-end restaurant front-end application built with **React 19**. This project focuses on delivering a visually stunning and seamless user experience, specifically engineered to be **fully responsive** across all device sizes—from large desktops to the smallest smartphones.
+**DineRoot** is a modern, high-end restaurant front-end application built with **React 19** and **Tailwind CSS**. This project delivers a visually stunning and seamless user experience, specifically engineered to be **fully responsive** across all device sizes using a mobile-first approach.
 
 ---
 
 ## ✨ Features
 
--   📱 **Fully Responsive:** Meticulously crafted layouts that adapt perfectly to Mobile, Tablet, and Desktop screens.
+-   📱 **Fully Responsive:** Meticulously crafted layouts using **Tailwind CSS Breakpoints** to adapt perfectly to Mobile, Tablet, and Desktop screens.
 -   🥗 **Interactive Menu:** A beautifully categorized food menu with smooth client-side filtering.
--   🎨 **Modern UI/UX:** Clean, elegant design using **React Icons** for a high-end professional look.
--   ⚡ **React 19 Performance:** Leveraging the latest React features for lightning-fast rendering and transitions.
--   🍱 **Specialty Sections:** Organized sections for Appetizers, Main Courses, Desserts, and Beverages.
+-   🎨 **Modern UI/UX:** Clean, elegant design leveraging **Tailwind's** utility classes for professional typography and spacing.
+-   ⚡ **React 19 Performance:** Utilizing the latest React features for lightning-fast rendering.
+-   🍱 **Specialty Sections:** Organized areas for Appetizers, Main Courses, Desserts, and Beverages.
 
 ---
 
 ## 🛠 Tech Stack
 
--   **Frontend:** [React 19](https://react.dev/)
+-   **Framework:** [React 19](https://react.dev/)
+-   **Styling:** [Tailwind CSS](https://tailwindcss.com/) (Utility-first CSS framework)
 -   **Icons:** [React Icons](https://react-icons.github.io/react-icons/)
--   **Styling:** CSS3 (Flexbox/Grid) with a Mobile-First approach.
 -   **Testing:** React Testing Library & Jest.
 
 ---
 
 ## 📱 Responsive Showcase
 
-The application is built using a **Mobile-First** strategy to ensure high performance on portable devices:
+The application is built with a **Mobile-First** strategy, ensuring high performance and readability on portable devices:
 
-* **Desktop:** Full-width hero sections and multi-column menu grids.
-* **Tablet:** Optimized spacing and adjusted font scales for mid-sized touch devices.
-* **Mobile:** Collapsible navigation menus (Hamburger menu) and single-column food cards for easy scrolling.
-
-
+* **Desktop:** Multi-column grids and expanded navigation.
+* **Tablet:** Optimized padding and adjusted font scales for mid-sized devices.
+* **Mobile:** Sleek single-column layouts and hamburger menu for effortless navigation.
 
 ---
 
 ## 🏗 Frontend Architecture
 
-As a **Front-end only** project, the architecture emphasizes clean component separation:
-
--   **Component-Based:** Every section (Navbar, Hero, Menu, Footer) is a self-contained, reusable React component.
--   **Fluid Layouts:** Uses relative units (%, vh, rem) to ensure the design scales smoothly without breaking.
--   **Data-Driven:** Menu items are stored in a central constants file, allowing for easy updates to prices or dishes.
+-   **Utility-First Styling:** Clean and maintainable styling using **Tailwind CSS**, reducing the need for bloated custom CSS files.
+-   **Component-Based:** Modular React components for easy maintenance and scalability.
+-   **Data-Driven:** Centralized constants for menu items, making it simple to manage content.
 
 ---
 
