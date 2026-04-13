@@ -1,0 +1,116 @@
+.res__footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 50px;
+}
+.res__footer-header {
+  background-color: var(--color-black);
+  border: 1px solid var(--color-golden);
+  padding: 40px;
+  width: 100%;
+  box-shadow: 22px 30px 95px 1px #000000b2;
+}
+.res__footer-header p {
+  text-align: center;
+}
+.res__footer-header .res__subheading {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.res__footer-header .res__subheading button {
+  display: none;
+}
+.res__footer-header-form {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 30px;
+}
+.res__footer-header-form-text {
+  width: 50%;
+  padding: 10px;
+  color: var(--color-golden);
+  border: 1px solid var(--color-crimson);
+  font-family: var(--font-base);
+  background-color: var(--color-black);
+  font-size: 16px;
+  border-radius: 5px;
+}
+.res__footer-header-form-text:focus {
+  outline: none;
+}
+.res__footer-des {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-align: center;
+  width: 100%;
+  gap: 30px;
+}
+.res__footer-des .box {
+  max-width: 280px;
+}
+.res__footer-des .box p {
+  font-size: 12px;
+}
+.res__footer-des-boxone h1 {
+  margin-bottom: 30px;
+  color: var(--color-golden);
+}
+.res__footer-des-boxone .date {
+  margin-bottom: 10px;
+}
+.res__footer-des-boxtwo h1 {
+  margin-bottom: 40px;
+}
+.res__footer-des-boxtwo img {
+  margin-top: 10px;
+}
+.res__footer-des-boxthree h1 {
+  color: var(--color-golden);
+  margin-bottom: 30px;
+}
+.res__footer-des-icons {
+  color: var(--color-crimson);
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+.res__footer-rights {
+  font-size: 16px;
+  font-family: var(--font-alt);
+  font-weight: 400;
+  color: var(--color-grey);
+}
+@media screen and (min-width: 2000px) {
+  .res__footer-des .box {
+    max-width: 500px;
+  }
+}
+@media screen and (max-width: 1100px) {
+  .res__footer-des .box {
+    max-width: 300px;
+  }
+}
+@media screen and (max-width: 550px) {
+  .res__footer-header {
+    padding: 20px;
+  }
+  .res__footer-header-form {
+    flex-direction: column;
+  }
+  .res__footer-header-form-text {
+    width: 100%;
+  }
+  .res__footer-des {
+    flex-direction: column;
+  }
+}

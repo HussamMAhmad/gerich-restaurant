@@ -1,0 +1,130 @@
+.res__navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: var(--color-black);
+  padding: 20px 50px;
+  color: var(--color-white);
+  position: relative;
+}
+.res__navbar-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.res__navbar-logo img {
+  width: 150px;
+  cursor: pointer;
+}
+.res__navbar-menu ul {
+  display: flex;
+  list-style: none;
+  align-items: center;
+  gap: 20px;
+}
+.res__navbar-menu li {
+  transition: ease 0.5s;
+}
+.res__navbar-menu li:hover {
+  color: var(--color-grey);
+}
+.res__navbar-sign {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.res__navbar-sign p {
+  display: flex;
+  align-items: center;
+  position: relative;
+  font-weight: 600;
+  cursor: pointer;
+}
+.res__navbar-sign p::before {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 1px;
+  width: 0px;
+  background-color: var(--color-golden);
+  transition: ease 0.5s;
+}
+.res__navbar-sign p:hover::before {
+  width: 100%;
+}
+.res__navbar-sign_login::after {
+  content: "";
+  position: absolute;
+  top: 0px;
+  right: -10px;
+  width: 1px;
+  height: 100%;
+  background-color: var(--color-grey);
+}
+.res__navbar-menu_container {
+  display: none;
+}
+.res__navbar-menu_container-close {
+  z-index: 4;
+  color: var(--color-golden);
+}
+.res__navbar-menu_container svg {
+  cursor: pointer;
+}
+.res__navbar-menu_container-side {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  top: 0px;
+  width: 100%;
+  background-color: var(--color-black);
+  height: 100vh;
+}
+.res__navbar-menu_container-side ul {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  list-style: none;
+  font-family: var(--font-base);
+  font-size: 28px;
+}
+.res__navbar-menu_container-side li {
+  color: var(--color-golden);
+  padding: 20px 0px;
+  transition: ease 0.5s;
+}
+.res__navbar-menu_container-side li:hover {
+  color: var(--color-white);
+}
+@media screen and (max-width: 2000px) {
+  .res__navbar-logo img {
+    width: 200px;
+  }
+}
+@media screen and (max-width: 1150px) {
+  .res__navbar-logo img {
+    width: 110px;
+  }
+  .res__navbar-sign {
+    font-weight: 600;
+    font-size: 14px;
+  }
+  .res__navbar-menu {
+    display: none;
+  }
+  .res__navbar-menu_container {
+    display: flex;
+  }
+}
+@media screen and (max-width: 550px) {
+  .res__navbar {
+    padding: 20px 30px;
+  }
+  .res__navbar-sign {
+    display: none;
+  }
+}

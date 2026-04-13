@@ -1,0 +1,26 @@
+.res__subheading {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  flex-direction: column;
+  flex: 1;
+  gap: 20px;
+}
+.res__subheading-content h1{
+    margin-top: 10px;
+}
+.res__subheading-text {
+  color: var(--color-grey);
+  font-family: var(--font-alt);
+  font-size: 16px;
+}
+.res__subheading button {
+  padding: 8px 32px;
+  background-color: var(--color-golden);
+  font-size: 16px;
+  font-weight: 700;
+  color: #0c0b08;
+  font-family: var(--font-base);
+  border: none;
+  cursor: pointer;
+}
